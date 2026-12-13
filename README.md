@@ -19,3 +19,4 @@ Cross-platform peer-to-peer file sharing and real-time collaboration.
 
 ## Status
 Early development scaffold. Not production-ready.
+# GhostLink
