@@ -1,0 +1,10 @@
+{
+  "name": "ghostlink",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev:host": "pnpm --filter @ghostlink/host dev",
+    "build": "pnpm -r build"
+  }
+}
