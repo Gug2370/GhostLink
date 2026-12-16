@@ -1,0 +1,11 @@
+services:
+  ghostlink-host:
+    build:
+      context: .
+      dockerfile: apps/host/Dockerfile
+    container_name: ghostlink-host
+    ports:
+      - "4317:4317"
+    environment:
+      PORT: 4317
+    restart: unless-stopped
