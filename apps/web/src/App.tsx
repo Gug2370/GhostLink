@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { io, Socket } from 'socket.io-client'
 import './App.css'
 
-const SERVER = `http://${window.location.hostname}:4317`
+const SERVER = window.location.origin
 
 type Transfer = {
   id: number
